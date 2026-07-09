@@ -1,7 +1,19 @@
 # PRISP: Privacy-Safe Few-Shot Personalization via Lightweight Adaptation
 
-Official repository for the paper:
-**["PRISP: Privacy-Safe Few-Shot Personalization via Lightweight Adaptation"](https://arxiv.org/abs/2601.06471)** **(ACL 2026 main)**
+<p align="center">
+  <b>🎉 Accepted to ACL 2026 Main Conference — <a href="https://aclanthology.org/2026.acl-long.1146/">Oral Presentation</a> 🎉</b>
+</p>
+
+<p align="center">
+  <a href="https://dohoonkim-ai.github.io/PRISP-page/"><img src="https://img.shields.io/badge/🌐%20Project%20Page-Visit%20Here-blue?style=for-the-badge" alt="Project Page"/></a>
+  <a href="https://aclanthology.org/2026.acl-long.1146/"><img src="https://img.shields.io/badge/📄%20Paper-ACL%20Anthology-ED1C24?style=for-the-badge" alt="ACL Anthology"/></a>
+  <img src="https://img.shields.io/badge/ACL%202026-Main%20Oral-success?style=for-the-badge" alt="ACL 2026 Main Oral"/>
+</p>
+
+Official repository for the **ACL 2026 Main (Oral)** paper:
+**["PRISP: Privacy-Safe Few-Shot Personalization via Lightweight Adaptation"](https://aclanthology.org/2026.acl-long.1146/)**
+
+> 👉 **New here? Start with the [Project Page](https://dohoonkim-ai.github.io/PRISP-page/)** for an easy-to-follow overview, visuals, and results before diving into the code.
 
 <p align="center">
   <img src="overall_method.png" alt="PRISP Framework Overview" width="700"/>
@@ -177,11 +189,19 @@ See Table 2 and Table 3 in the paper for full per-task results and the full-data
 If you find this work useful, please cite:
 
 ```bibtex
-@article{park2026prisp,
-  title={PRISP: Privacy-Safe Few-Shot Personalization via Lightweight Adaptation},
-  author={Park, Junho and Kim, Dohoon and Moon, Taesup},
-  journal={arXiv preprint arXiv:2601.06471},
-  year={2026}
+@inproceedings{park-etal-2026-prisp,
+    title = "{PRISP}: Privacy-Safe Few-Shot Personalization via Lightweight Adaptation",
+    author = "Park, Junho  and
+      Kim, Dohoon  and
+      Moon, Taesup",
+    booktitle = "Proceedings of the 64th Annual Meeting of the {A}ssociation for {C}omputational {L}inguistics (Volume 1: Long Papers)",
+    month = jul,
+    year = "2026",
+    address = "San Diego, California, United States",
+    publisher = "Association for Computational Linguistics",
+    url = "https://aclanthology.org/2026.acl-long.1146/",
+    doi = "10.18653/v1/2026.acl-long.1146",
+    pages = "24986--25003"
 }
 ```
 
