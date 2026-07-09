@@ -7,7 +7,6 @@
 <p align="center">
   <a href="https://dohoonkim-ai.github.io/PRISP-page/"><img src="https://img.shields.io/badge/🌐%20Project%20Page-Visit%20Here-blue?style=for-the-badge" alt="Project Page"/></a>
   <a href="https://aclanthology.org/2026.acl-long.1146/"><img src="https://img.shields.io/badge/📄%20Paper-ACL%20Anthology-ED1C24?style=for-the-badge" alt="ACL Anthology"/></a>
-  <img src="https://img.shields.io/badge/ACL%202026-Main%20Oral-success?style=for-the-badge" alt="ACL 2026 Main Oral"/>
 </p>
 
 Official repository for the **ACL 2026 Main (Oral)** paper:
